@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-post-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node collect.mjs",
+    "analyze": "node analyze.mjs",
+    "sheet-sync": "python3 sync_to_google_sheets.py",
+    "run": "node run.mjs"
+  },
+  "dependencies": {
+    "openai": "^4.104.0",
+    "playwright": "^1.53.1"
+  }
+}

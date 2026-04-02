@@ -1,0 +1,5 @@
+.env
+truewind_sheets/service_account.json
+.DS_Store
+__pycache__/
+*.pyc

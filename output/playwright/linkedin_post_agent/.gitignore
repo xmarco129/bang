@@ -1,0 +1,9 @@
+node_modules/
+.vendor/
+.env
+.browser-profile/
+data/raw/
+data/screenshots/
+reports/*.json
+reports/*.md
+!reports/.gitkeep

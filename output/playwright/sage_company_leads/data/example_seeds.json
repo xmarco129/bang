@@ -1,0 +1,12 @@
+[
+  {
+    "company_name": "Example Company",
+    "company_domain": "example.com",
+    "company_website": "https://www.example.com",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "case_study",
+    "sage_evidence_url": "https://example.com/case-study",
+    "sage_evidence_snippet": "Example Company publicly says it implemented Sage Intacct.",
+    "sage_confidence": "high"
+  }
+]

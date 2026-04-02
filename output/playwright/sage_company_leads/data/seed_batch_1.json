@@ -1,0 +1,52 @@
+[
+  {
+    "company_name": "Room to Read",
+    "company_domain": "roomtoread.org",
+    "company_website": "https://www.roomtoread.org",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "case_study",
+    "sage_evidence_url": "https://www.sage.com/en-us/sage-business-cloud/intacct/industry/nonprofit/international-nonprofits-ngo/",
+    "sage_evidence_snippet": "Sage says World Learning, Room to Read, and other nonprofits use Sage Intacct to streamline global finance.",
+    "sage_confidence": "high"
+  },
+  {
+    "company_name": "Children's Hunger Fund",
+    "company_domain": "childrenshungerfund.org",
+    "company_website": "https://childrenshungerfund.org",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "case_study",
+    "sage_evidence_url": "https://www.sage.com/en-ca/success-stories/childrens-hunger-fund/",
+    "sage_evidence_snippet": "Sage says Children's Hunger Fund chose Sage Intacct to replace spreadsheet-heavy finance workflows.",
+    "sage_confidence": "high"
+  },
+  {
+    "company_name": "Whole Family Health Center",
+    "company_domain": "wfhcfl.org",
+    "company_website": "https://wfhcfl.org",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "press_release",
+    "sage_evidence_url": "https://www.sage.com/en-us/news/press-releases/2021/04/nonprofit-whole-family-health-center-uses-sage-intacct-to-boost-accounting/",
+    "sage_evidence_snippet": "Sage says the nonprofit migrated from Sage 50 to Sage Intacct and cut close time substantially.",
+    "sage_confidence": "high"
+  },
+  {
+    "company_name": "Remote Area Medical",
+    "company_domain": "ramusa.org",
+    "company_website": "https://www.ramusa.org",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "case_study",
+    "sage_evidence_url": "https://www.sage.com/en-au/success-stories/remote-area-medical/",
+    "sage_evidence_snippet": "Sage says Remote Area Medical uses Sage Intacct for clinic-level financial visibility and donor accountability.",
+    "sage_confidence": "high"
+  },
+  {
+    "company_name": "Vitamin Angels",
+    "company_domain": "vitaminangels.org",
+    "company_website": "https://vitaminangels.org",
+    "sage_product_mentioned": "Sage Intacct",
+    "sage_evidence_type": "case_study",
+    "sage_evidence_url": "https://www.sage.com/en-gb/success-stories/vitamin-angels/",
+    "sage_evidence_snippet": "Sage says Vitamin Angels used Sage Intacct to improve financial management and unlock restricted funding.",
+    "sage_confidence": "high"
+  }
+]

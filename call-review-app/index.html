@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nooks Call Review</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="page-bar">
+        <div>
+          <p class="eyebrow">Call Review Workspace</p>
+          <h1>Nooks Lead Analyzer</h1>
+        </div>
+        <div class="page-bar-meta">
+          <span>Local only</span>
+          <span>Call Id memory</span>
+          <span>Lead rolodex</span>
+        </div>
+      </header>
+
+      <main class="app-grid">
+        <section class="top-grid">
+          <section class="panel panel-input">
+            <div class="section-head">
+              <div>
+                <p class="section-kicker">Input</p>
+                <h2>Load your call data</h2>
+              </div>
+              <div class="button-row">
+                <button id="loadSampleBtn" class="ghost-button" type="button">Load sample</button>
+                <button id="resetMemoryBtn" class="ghost-button" type="button">Reset memory</button>
+              </div>
+            </div>
+
+            <label class="file-picker">
+              <span>Upload CSV</span>
+              <input id="fileInput" type="file" accept=".csv,text/csv" />
+            </label>
+
+            <label class="text-label" for="csvInput">Or paste CSV here</label>
+            <textarea
+              id="csvInput"
+              spellcheck="false"
+              placeholder="Paste your Nooks export here."
+            ></textarea>
+
+            <div class="actions">
+              <button id="analyzeBtn" class="primary-button" type="button">Analyze calls</button>
+              <button id="clearBtn" class="secondary-button" type="button">Clear</button>
+            </div>
+
+            <div class="supported-columns">
+              <p>Optimized for Nooks exports with fields like:</p>
+              <p class="mono">
+                Call Id, Call Notes, Disposition / Sentiment, Prospect Name, Company Name,
+                Call Time, User Name, Prospect Title, Recording, Transcript
+              </p>
+            </div>
+          </section>
+
+          <section class="panel panel-summary">
+            <div class="section-head">
+              <div>
+                <p class="section-kicker">Metrics</p>
+                <h2>Pipeline snapshot</h2>
+              </div>
+            </div>
+
+            <div id="summaryCards" class="summary-cards empty-state">
+              Run an analysis to see lead counts, good vs bad conversations, objection trends, and duplicate updates.
+            </div>
+          </section>
+        </section>
+
+        <section class="panel panel-detail">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Lead Detail</p>
+              <h2>Selected lead</h2>
+            </div>
+          </div>
+
+          <div id="detailView" class="detail-empty">
+            Load a CSV and select a lead from the rolodex below.
+          </div>
+        </section>
+
+        <section class="panel panel-results">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Rolodex</p>
+              <h2>Lead list</h2>
+            </div>
+            <input
+              id="searchInput"
+              class="search-input"
+              type="search"
+              placeholder="Filter by lead, company, rep, objection, or notes"
+            />
+          </div>
+
+          <div id="resultsMeta" class="results-meta">No analysis yet.</div>
+          <div id="leadList" class="lead-list">
+            <div class="empty-table">Paste a CSV and click <span class="mono">Analyze calls</span>.</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

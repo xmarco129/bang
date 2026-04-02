@@ -1,0 +1,12 @@
+[
+  {
+    "company_name": "Example QBO Company",
+    "company_domain": "example.com",
+    "company_website": "https://www.example.com",
+    "product_mentioned": "QuickBooks Online",
+    "evidence_type": "case_study",
+    "evidence_url": "https://example.com/case-study",
+    "evidence_snippet": "Example QBO Company publicly says it uses QuickBooks Online.",
+    "product_confidence": "high"
+  }
+]

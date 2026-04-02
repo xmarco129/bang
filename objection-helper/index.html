@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Truewind Cold Call Helper</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <main class="app-grid">
+        <header class="panel statement-bar">
+          <div class="statement-layout">
+            <div class="statement-copy">
+              <p class="section-kicker">Positioning</p>
+              <h1 class="statement-title">
+                Truewind is an accounting automation platform that sits on top of your ERP to
+                streamline reconciliations, workpapers, and journal entries so finance teams can
+                close faster with less manual work.
+              </h1>
+            </div>
+            <div id="summaryCards" class="summary-cards summary-strip"></div>
+          </div>
+        </header>
+
+        <section class="panel search-module">
+          <div class="search-module-head">
+            <div>
+              <p class="eyebrow">Truewind Cold Call Desk</p>
+              <h2>Search what they said</h2>
+            </div>
+            <div class="shortcut-note">
+              <span class="shortcut-chip">/ focus</span>
+              <span class="shortcut-chip">↑ ↓ move</span>
+            </div>
+          </div>
+
+          <label class="sr-only" for="searchInput">Search what they said</label>
+          <div class="search-shell">
+            <div class="search-shell-main">
+              <span class="search-shell-label">Live call search</span>
+              <input
+                id="searchInput"
+                class="search-input search-input-lg"
+                type="search"
+                placeholder='Example: "we already use BlackLine"'
+                autocomplete="off"
+              />
+            </div>
+            <button id="clearSearchBtn" class="ghost-button search-clear" type="button">Clear</button>
+          </div>
+
+          <div class="search-module-meta">
+            <div id="resultsMeta" class="results-meta">Loading library…</div>
+          </div>
+
+          <div id="categoryFilters" class="filter-row"></div>
+
+          <div class="example-block">
+            <p class="example-label">Quick searches</p>
+            <div class="example-row" id="exampleRow">
+              <button class="example-chip" type="button" data-example="we already use blackline">
+                we already use blackline
+              </button>
+              <button class="example-chip" type="button" data-example="not a priority right now">
+                not a priority right now
+              </button>
+              <button class="example-chip" type="button" data-example="we are building this in house">
+                we are building this in house
+              </button>
+              <button class="example-chip" type="button" data-example="how are you different from digits">
+                how are you different from digits
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace-grid">
+          <section class="panel panel-results">
+            <div class="section-head section-head-tight">
+              <div>
+                <p class="section-kicker">Matches</p>
+                <h2>Best fits</h2>
+              </div>
+            </div>
+
+            <div id="resultsList" class="results-list">
+              <div class="empty-table">No matches yet.</div>
+            </div>
+          </section>
+
+          <div class="detail-column">
+            <section class="panel panel-detail">
+              <div class="section-head section-head-tight">
+              <div>
+                  <p class="section-kicker">Live Response</p>
+                  <h2>What to say next</h2>
+              </div>
+            </div>
+
+            <div id="detailView" class="detail-empty">
+              Search for an objection or select a result to view the response card.
+            </div>
+            </section>
+
+            <details class="panel panel-drawer">
+              <summary class="drawer-toggle">
+                <div>
+                  <p class="section-kicker">Library Tools</p>
+                  <h2>Import, export, and reset</h2>
+                </div>
+                <span class="drawer-hint">Open</span>
+              </summary>
+
+              <div class="drawer-content">
+                <div class="button-row drawer-actions">
+                  <button id="loadStarterBtn" class="ghost-button" type="button">Load Truewind set</button>
+                  <button id="resetLibraryBtn" class="ghost-button" type="button">Reset library</button>
+                  <button id="exportBtn" class="secondary-button" type="button">Export JSON</button>
+                </div>
+
+                <label class="file-picker">
+                  <span>Upload CSV or JSON</span>
+                  <input id="fileInput" type="file" accept=".csv,.json,text/csv,application/json" />
+                </label>
+
+                <label class="text-label" for="importInput">Paste CSV or JSON</label>
+                <textarea
+                  id="importInput"
+                  spellcheck="false"
+                  placeholder="CSV headers: category,title,signals,keywords,response,proof,followUp,tags,priority"
+                ></textarea>
+
+                <div class="actions">
+                  <button id="importBtn" class="primary-button" type="button">Import library</button>
+                  <button id="clearImportBtn" class="secondary-button" type="button">Clear</button>
+                </div>
+
+                <div class="supported-columns">
+                  <p>Recommended fields:</p>
+                  <p class="mono">
+                    category, title, signals, keywords, response, proof, followUp, tags, priority
+                  </p>
+                  <p>
+                    Use <span class="mono">|</span> or <span class="mono">;</span> between
+                    multiple signals, keywords, or tags.
+                  </p>
+                </div>
+
+                <div id="importStatus" class="import-status">Truewind library is loaded by default.</div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

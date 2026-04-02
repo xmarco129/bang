@@ -1,0 +1,11 @@
+{
+  "name": "qbo-company-leads",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "research": "node research.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.53.1"
+  }
+}
